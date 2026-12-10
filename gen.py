@@ -170,7 +170,7 @@ def pin():                            # sei cifre una alla volta, poi si azzera 
     css = "".join(f"@keyframes d{i}{{0%{{fill:{ORANGE}}}{12 + i * 8}%{{fill:{INK}}}84%,100%{{fill:{ORANGE}}}}}" for i in range(6))
     return f'<rect x="5" width="201" height="112" fill="{ORANGE}"/>{out}', css
 
-tg, steak, site = shot("telegram", 413, 289, 206, 14), shot("steak", 201, 435, 112, 18), shot("torinz", 836, 455, 380, 16)
+tg, steak, site = shot("telegram", 413, 289, 206, 14), shot("steak", 201, 435, 112, 18), shot("torinz", 836, 1000, 380, 14)
 out = {
     "hero": hero(),
     "tile-torinz": card(846, 462, 380, site[0], "torinz.it", "My portfolio: apps, websites and projects between software and hardware.", "NEW · PORTFOLIO", site[1]),
